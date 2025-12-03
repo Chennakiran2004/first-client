@@ -1,0 +1,22 @@
+{
+  "title": "アカウント作成",
+  "subtitle": "始めるには登録してください",
+  "username": "ユーザー名",
+  "email": "メールアドレス",
+  "password": "パスワード",
+  "confirmPassword": "パスワード確認",
+  "preferredLanguage": "希望言語",
+  "selectLanguage": "言語を選択",
+  "signUp": "登録",
+  "usernameRequired": "ユーザー名は必須です",
+  "usernameMinLength": "ユーザー名は3文字以上である必要があります",
+  "emailRequired": "メールアドレスは必須です",
+  "emailInvalid": "有効なメールアドレスを入力してください",
+  "passwordRequired": "パスワードは必須です",
+  "passwordMinLength": "パスワードは6文字以上である必要があります",
+  "confirmPasswordRequired": "パスワードを確認してください",
+  "passwordsDontMatch": "パスワードが一致しません",
+  "languageRequired": "希望言語を選択してください",
+  "signupSuccess": "登録成功！"
+}
+

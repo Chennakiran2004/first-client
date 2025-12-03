@@ -1,0 +1,22 @@
+{
+  "title": "Konto erstellen",
+  "subtitle": "Registrieren Sie sich, um zu beginnen",
+  "username": "Benutzername",
+  "email": "E-Mail",
+  "password": "Passwort",
+  "confirmPassword": "Passwort bestätigen",
+  "preferredLanguage": "Bevorzugte Sprache",
+  "selectLanguage": "Sprache auswählen",
+  "signUp": "Registrieren",
+  "usernameRequired": "Benutzername ist erforderlich",
+  "usernameMinLength": "Benutzername muss mindestens 3 Zeichen lang sein",
+  "emailRequired": "E-Mail ist erforderlich",
+  "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+  "passwordRequired": "Passwort ist erforderlich",
+  "passwordMinLength": "Passwort muss mindestens 6 Zeichen lang sein",
+  "confirmPasswordRequired": "Bitte bestätigen Sie Ihr Passwort",
+  "passwordsDontMatch": "Passwörter stimmen nicht überein",
+  "languageRequired": "Bitte wählen Sie eine bevorzugte Sprache",
+  "signupSuccess": "Registrierung erfolgreich!"
+}
+

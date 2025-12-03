@@ -1,0 +1,23 @@
+{
+  "title": "खाता बनाएं",
+  "subtitle": "शुरू करने के लिए साइन अप करें",
+  "username": "उपयोगकर्ता नाम",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "confirmPassword": "पासवर्ड की पुष्टि करें",
+  "preferredLanguage": "पसंदीदा भाषा",
+  "selectLanguage": "भाषा चुनें",
+  "signUp": "साइन अप करें",
+  "usernameRequired": "उपयोगकर्ता नाम आवश्यक है",
+  "usernameMinLength": "उपयोगकर्ता नाम कम से कम 3 अक्षर का होना चाहिए",
+  "emailRequired": "ईमेल आवश्यक है",
+  "emailInvalid": "कृपया एक वैध ईमेल पता दर्ज करें",
+  "passwordRequired": "पासवर्ड आवश्यक है",
+  "passwordMinLength": "पासवर्ड कम से कम 6 अक्षर का होना चाहिए",
+  "confirmPasswordRequired": "कृपया अपने पासवर्ड की पुष्टि करें",
+  "passwordsDontMatch": "पासवर्ड मेल नहीं खाते",
+  "languageRequired": "कृपया एक पसंदीदा भाषा चुनें",
+  "signupSuccess": "साइनअप सफल!",
+  "signingUp": "साइन अप हो रहा है...",
+  "signupError": "साइन अप असफल रहा। कृपया पुनः प्रयास करें।"
+}

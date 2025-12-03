@@ -1,0 +1,23 @@
+{
+  "title": "Create Account",
+  "subtitle": "Sign up to get started",
+  "username": "Username",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "preferredLanguage": "Preferred Language",
+  "selectLanguage": "Select a language",
+  "signUp": "Sign Up",
+  "usernameRequired": "Username is required",
+  "usernameMinLength": "Username must be at least 3 characters",
+  "emailRequired": "Email is required",
+  "emailInvalid": "Please enter a valid email address",
+  "passwordRequired": "Password is required",
+  "passwordMinLength": "Password must be at least 6 characters",
+  "confirmPasswordRequired": "Please confirm your password",
+  "passwordsDontMatch": "Passwords do not match",
+  "languageRequired": "Please select a preferred language",
+  "signupSuccess": "Signup successful!",
+  "signingUp": "Signing Up...",
+  "signupError": "Failed to sign up. Please try again."
+}

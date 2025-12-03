@@ -1,0 +1,23 @@
+{
+  "title": "ఖాతా సృష్టించండి",
+  "subtitle": "ప్రారంభించడానికి సైన్ అప్ చేయండి",
+  "username": "వినియోగదారు పేరు",
+  "email": "ఇమెయిల్",
+  "password": "పాస్వర్డ్",
+  "confirmPassword": "పాస్వర్డ్ నిర్ధారించండి",
+  "preferredLanguage": "ఇష్టమైన భాష",
+  "selectLanguage": "భాషను ఎంచుకోండి",
+  "signUp": "సైన్ అప్ చేయండి",
+  "usernameRequired": "వినియోగదారు పేరు అవసరం",
+  "usernameMinLength": "వినియోగదారు పేరు కనీసం 3 అక్షరాలు ఉండాలి",
+  "emailRequired": "ఇమెయిల్ అవసరం",
+  "emailInvalid": "దయచేసి చెల్లుబాటు అయ్యే ఇమెయిల్ చిరునామా నమోదు చేయండి",
+  "passwordRequired": "పాస్వర్డ్ అవసరం",
+  "passwordMinLength": "పాస్వర్డ్ కనీసం 6 అక్షరాలు ఉండాలి",
+  "confirmPasswordRequired": "దయచేసి మీ పాస్వర్డ్ నిర్ధారించండి",
+  "passwordsDontMatch": "పాస్వర్డ్‌లు సరిపోలడం లేదు",
+  "languageRequired": "దయచేసి ఇష్టమైన భాషను ఎంచుకోండి",
+  "signupSuccess": "సైన్ అప్ విజయవంతమైంది!",
+  "signingUp": "సైన్ అప్ చేయడం...",
+  "signupError": "సైన్ అప్ విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి."
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Создать аккаунт",
+  "subtitle": "Зарегистрируйтесь, чтобы начать",
+  "username": "Имя пользователя",
+  "email": "Email",
+  "password": "Пароль",
+  "confirmPassword": "Подтвердите пароль",
+  "preferredLanguage": "Предпочитаемый язык",
+  "selectLanguage": "Выберите язык",
+  "signUp": "Зарегистрироваться",
+  "usernameRequired": "Имя пользователя обязательно",
+  "usernameMinLength": "Имя пользователя должно содержать не менее 3 символов",
+  "emailRequired": "Email обязателен",
+  "emailInvalid": "Пожалуйста, введите действительный email адрес",
+  "passwordRequired": "Пароль обязателен",
+  "passwordMinLength": "Пароль должен содержать не менее 6 символов",
+  "confirmPasswordRequired": "Пожалуйста, подтвердите пароль",
+  "passwordsDontMatch": "Пароли не совпадают",
+  "languageRequired": "Пожалуйста, выберите предпочитаемый язык",
+  "signupSuccess": "Регистрация успешна!"
+}
+

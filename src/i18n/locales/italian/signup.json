@@ -1,0 +1,22 @@
+{
+  "title": "Crea Account",
+  "subtitle": "Registrati per iniziare",
+  "username": "Nome utente",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Conferma password",
+  "preferredLanguage": "Lingua preferita",
+  "selectLanguage": "Seleziona una lingua",
+  "signUp": "Registrati",
+  "usernameRequired": "Il nome utente è obbligatorio",
+  "usernameMinLength": "Il nome utente deve contenere almeno 3 caratteri",
+  "emailRequired": "L'email è obbligatoria",
+  "emailInvalid": "Inserisci un indirizzo email valido",
+  "passwordRequired": "La password è obbligatoria",
+  "passwordMinLength": "La password deve contenere almeno 6 caratteri",
+  "confirmPasswordRequired": "Conferma la tua password",
+  "passwordsDontMatch": "Le password non corrispondono",
+  "languageRequired": "Seleziona una lingua preferita",
+  "signupSuccess": "Registrazione riuscita!"
+}
+

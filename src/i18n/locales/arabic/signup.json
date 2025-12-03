@@ -1,0 +1,22 @@
+{
+  "title": "إنشاء حساب",
+  "subtitle": "سجل للبدء",
+  "username": "اسم المستخدم",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "preferredLanguage": "اللغة المفضلة",
+  "selectLanguage": "اختر لغة",
+  "signUp": "التسجيل",
+  "usernameRequired": "اسم المستخدم مطلوب",
+  "usernameMinLength": "يجب أن يكون اسم المستخدم 3 أحرف على الأقل",
+  "emailRequired": "البريد الإلكتروني مطلوب",
+  "emailInvalid": "يرجى إدخال عنوان بريد إلكتروني صالح",
+  "passwordRequired": "كلمة المرور مطلوبة",
+  "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+  "confirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+  "passwordsDontMatch": "كلمات المرور غير متطابقة",
+  "languageRequired": "يرجى اختيار اللغة المفضلة",
+  "signupSuccess": "تم التسجيل بنجاح!"
+}
+

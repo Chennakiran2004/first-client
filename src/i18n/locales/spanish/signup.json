@@ -1,0 +1,24 @@
+{
+  "title": "Crear Cuenta",
+  "subtitle": "Regístrate para comenzar",
+  "username": "Nombre de usuario",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "confirmPassword": "Confirmar contraseña",
+  "preferredLanguage": "Idioma preferido",
+  "selectLanguage": "Selecciona un idioma",
+  "signUp": "Registrarse",
+  "usernameRequired": "El nombre de usuario es requerido",
+  "usernameMinLength": "El nombre de usuario debe tener al menos 3 caracteres",
+  "emailRequired": "El correo electrónico es requerido",
+  "emailInvalid": "Por favor ingresa un correo electrónico válido",
+  "passwordRequired": "La contraseña es requerida",
+  "passwordMinLength": "La contraseña debe tener al menos 6 caracteres",
+  "confirmPasswordRequired": "Por favor confirma tu contraseña",
+  "passwordsDontMatch": "Las contraseñas no coinciden",
+  "languageRequired": "Por favor selecciona un idioma preferido",
+  "signupSuccess": "¡Registro exitoso!",
+  "signingUp": "Registrando...",
+  "signupError": "Error al registrarse. Por favor intenta de nuevo."
+}
+

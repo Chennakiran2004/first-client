@@ -1,0 +1,22 @@
+{
+  "title": "创建账户",
+  "subtitle": "注册以开始",
+  "username": "用户名",
+  "email": "电子邮箱",
+  "password": "密码",
+  "confirmPassword": "确认密码",
+  "preferredLanguage": "首选语言",
+  "selectLanguage": "选择语言",
+  "signUp": "注册",
+  "usernameRequired": "用户名是必需的",
+  "usernameMinLength": "用户名至少需要3个字符",
+  "emailRequired": "电子邮箱是必需的",
+  "emailInvalid": "请输入有效的电子邮箱地址",
+  "passwordRequired": "密码是必需的",
+  "passwordMinLength": "密码至少需要6个字符",
+  "confirmPasswordRequired": "请确认您的密码",
+  "passwordsDontMatch": "密码不匹配",
+  "languageRequired": "请选择首选语言",
+  "signupSuccess": "注册成功！"
+}
+
